@@ -1,0 +1,7 @@
+C:\Users\Jenny Virani\Downloads\Hospital_management_System (1)\Hospital_management_System\Hospital_management_System\bin\Hospital_management_System.dll.config
+C:\Users\Jenny Virani\Downloads\Hospital_management_System (1)\Hospital_management_System\Hospital_management_System\bin\Hospital_management_System.dll
+C:\Users\Jenny Virani\Downloads\Hospital_management_System (1)\Hospital_management_System\Hospital_management_System\bin\Hospital_management_System.pdb
+C:\Users\Jenny Virani\Downloads\Hospital_management_System (1)\Hospital_management_System\Hospital_management_System\obj\Release\Hospital_management_System.csproj.AssemblyReference.cache
+C:\Users\Jenny Virani\Downloads\Hospital_management_System (1)\Hospital_management_System\Hospital_management_System\obj\Release\Hospital_management_System.csproj.CoreCompileInputs.cache
+C:\Users\Jenny Virani\Downloads\Hospital_management_System (1)\Hospital_management_System\Hospital_management_System\obj\Release\Hospital_management_System.dll
+C:\Users\Jenny Virani\Downloads\Hospital_management_System (1)\Hospital_management_System\Hospital_management_System\obj\Release\Hospital_management_System.pdb
